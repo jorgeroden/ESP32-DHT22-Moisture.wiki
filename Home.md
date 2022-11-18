@@ -23,7 +23,7 @@ ESP32 -> components
 --------------------
 * D0    -> LED
 * D32   -> DHT data pin
-* D34   -> Analog output soil sensor
+* D34   -> Analog output soil moisture sensor
 
 ![esquema1](https://user-images.githubusercontent.com/7198454/202787484-e922b0ef-0b00-4bd2-8fa7-e304d6114578.png)
 (https://wokwi.com/projects/new/esp32)
