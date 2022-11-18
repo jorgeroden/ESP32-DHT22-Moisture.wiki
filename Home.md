@@ -25,7 +25,7 @@ ESP32 -> components
 * D32   -> DHT data pin
 * D34   -> Analog output soil sensor
 
-![esquema1](https://user-images.githubusercontent.com/7198454/202787347-cd0b5f01-4a3d-470f-a1d6-0c3c5ca4e720.svg)
+![esquema1](https://user-images.githubusercontent.com/7198454/202787484-e922b0ef-0b00-4bd2-8fa7-e304d6114578.png)
 
 # Vídeo del proyecto
 
