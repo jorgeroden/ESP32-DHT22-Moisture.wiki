@@ -21,8 +21,6 @@ https://github.com/jorgeroden/ESP32-DHT22-Moisture/blob/main/irrigation_system.i
 
 ESP32 -> components
 --------------------
-***
-
 * D0    -> LED
 * D32   -> DHT data pin
 * D34   -> Analog output soil sensor
