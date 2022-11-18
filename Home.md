@@ -17,7 +17,7 @@ Los datos se envían cada 15 segundos a la plataforma Thingspeak para su monitor
 
 https://github.com/jorgeroden/ESP32-DHT22-Moisture/blob/main/irrigation_system.ino
 
-#Esquema eléctrico y tabla de conexiones
+# Esquema eléctrico y tabla de conexiones
 
 ESP32 -> components
 --------------------
