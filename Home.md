@@ -6,9 +6,9 @@ Montaje para el control del riego para una planta con monitorización de de temp
 
 Placa ESP 32 WEMOS LOLIN 32
 Protoboard
-1 x LED
-1 x DHT22
-1 x SOIL MOISTURE SENSOR
+* 1 x LED
+* 1 x DHT22
+* 1 x SOIL MOISTURE SENSOR
 
 Cuando el sensor de humedad está "seco" se enciende un LED que simula la activación de una electroválvula para iniciar el riego. Cuando la tierra está humeda el LED permanece apagado (no se riega).
 Los datos se envían cada 15 segundos a la plataforma Thingspeak para su monitorización. URL: [https://thingspeak.com/channels/1941900](https://thingspeak.com/channels/1941900)
