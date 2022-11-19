@@ -1,23 +1,25 @@
 Welcome to the ESP32-DHT22-Moisture wiki!
-# Descripción
-Montaje para el control del riego para una planta con monitorización de de temperatura, humedad del ambiente y humedad de la tierra con ESP32.
+# Description
 
-#Materiales:
+Irrigation control system for a plant.  Monitoring of temperature, ambient humidity and soil humidity with ESP32.
 
-Placa ESP 32 WEMOS LOLIN 32
+#Materials:
+
+Board ESP 32 WEMOS LOLIN 32
 Protoboard
 * 1 x LED
 * 1 x DHT 22
 * 1 x SOIL MOISTURE SENSOR
 
-Cuando el sensor de humedad está "seco" se enciende un LED que simula la activación de una electroválvula para iniciar el riego. Cuando la tierra está humeda el LED permanece apagado (no se riega).
-Los datos se envían cada 15 segundos a la plataforma Thingspeak para su monitorización. URL: [https://thingspeak.com/channels/1941900](https://thingspeak.com/channels/1941900)
+When the soil (moisture sensor) is "dry" a LED lights up that simulates the activation of a solenoid valve to start irrigation. When the soil is wet, the LED remains off (no watering).
+The data is sent every 15 seconds to the Thingspeak platform for monitoring.
+ URL: [https://thingspeak.com/channels/1941900](https://thingspeak.com/channels/1941900)
 
-# Programa
+# Program
 
 https://github.com/jorgeroden/ESP32-DHT22-Moisture/blob/main/irrigation_system.ino
 
-# Esquema eléctrico y tabla de conexiones
+# Wiring diagram and connection table
 
 ESP32 -> components
 --------------------
