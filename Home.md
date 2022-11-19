@@ -29,7 +29,8 @@ ESP32 -> components
 
 ![esquema1](https://user-images.githubusercontent.com/7198454/202787484-e922b0ef-0b00-4bd2-8fa7-e304d6114578.png)
 (https://wokwi.com/projects/new/esp32)
-# Vídeo del proyecto
+
+# Working prototype video.
 
 [https://www.youtube.com/watch?v=I_y63VFGErQ](https://www.youtube.com/watch?v=I_y63VFGErQ)
 
