@@ -1,7 +1,7 @@
 Welcome to the ESP32-DHT22-Moisture wiki!
 # Description
 
-Irrigation control system for a plant.  Monitoring of temperature, ambient humidity and soil humidity with ESP32.
+Simulation of an irrigation control system for a plant. Monitoring of temperature (Celsius), air humidity and soil humidity with ESP32.
 
 #Materials:
 
